@@ -1,6 +1,5 @@
 #!/bin/bash
 # Script: 03_gestion_usuarios.sh - Gestión de usuarios, grupos y permisos
-# Autor: Huaman Laime & Quijandria Chavez - Noviembre 2026
 
 # Configuración robusta
 set -o pipefail
