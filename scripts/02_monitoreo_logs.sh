@@ -1,6 +1,5 @@
 #!/bin/bash
 # Script: 02_monitoreo_logs.sh - Monitoreo de logs con alertas
-# Autor: Huaman Laime & Quijandria Chavez - Noviembre 2026
 
 # Configuración robusta
 set -o pipefail
