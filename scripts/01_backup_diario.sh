@@ -1,6 +1,5 @@
 #!/bin/bash
 # Script: 01_backup_diario.sh - Sistema de copias de seguridad
-# Autor: Huaman Laime & Quijandria Chavez - Noviembre 2026
 
 # Configuración robusta
 set -o pipefail
