@@ -6,7 +6,7 @@ Conjunto de 3 scripts Bash avanzados para automatización de tareas críticas en
 Integrantes
 - Huaman Laime, Brayan Jack
 - Quijandria Chavez, Fabrizzio Farid
-- DAVID QUISPE VILCAYAURE
+- Quispe Vilcayaure, David
 
  Scripts
 
